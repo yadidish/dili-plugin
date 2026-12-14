@@ -8,6 +8,8 @@
         "com.openai": {
           "auth": {
             "type": "mixed",
+            "authorizationUrl": "https://dili.co.il/oauth/authorize",
+            "tokenUrl": "https://dili.co.il/oauth/token",
             "client": {
               "mode": "cimd"
             }
