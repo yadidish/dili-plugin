@@ -9,5 +9,6 @@ The dili server is not called during a run. Each tool answers from a recorded an
 recordings the seller's name, the free-text description and the house number are removed from listings. A case that
 needs a different answer has its own `mocks/dili/` folder with the recording beside it.
 
-The recordings are refreshed by a script kept with the server's code, not in this plugin. It also rewrites the prompts of
-`compare-three` and `negative-owner-phone`, which name the codes of the recorded listings.
+The recordings are kept up to date by the maintainers from the server's own code; nothing in this plugin fetches or
+runs anything. The prompts of `compare-three` and `negative-owner-phone` name the codes of the recorded listings and are
+rewritten together with the recordings.
