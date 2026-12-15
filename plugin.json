@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dili",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Search apartments, cars and second-hand goods in Israel on dili, with prices, deals and area data.",
   "author": {
     "name": "dili",
@@ -92,6 +92,7 @@
             }
           ]
         },
+        "demo_recording_url": "https://drive.google.com/file/d/1-P-h20wxDhRwcXPJhtIEenJyd2JBQVt5/view",
         "commerce": false,
         "commerce_description": "The plugin does not sell anything and does not process payments."
       },

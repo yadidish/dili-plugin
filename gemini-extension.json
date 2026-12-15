@@ -1,6 +1,6 @@
 {
   "name": "dili",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Search apartments, cars and second-hand goods in Israel on dili, with prices, deals and area data.",
   "mcpServers": {
     "dili": {
